@@ -1,0 +1,7 @@
+bin/
+obj/
+.vs/
+students.json
+ports.json
+port-log.txt
+
